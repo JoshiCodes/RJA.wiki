@@ -3,7 +3,7 @@ Welcome to the RJA wiki!
 # Overview
 * [Install](https://github.com/JoshiCodes/RJA#examples)
 
-# Documentation
+# Usage
 * [RestActions]()
 * [Sending Messages]()
 * [Events and EventListeners]()
