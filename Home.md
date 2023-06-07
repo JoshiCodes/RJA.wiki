@@ -1,7 +1,7 @@
 Welcome to the RJA wiki!
 
 # Overview
-* [Install](https://github.com/JoshiCodes/RJA#examples)
+* [Install](https://github.com/JoshiCodes/RJA#install)
 
 # [Usage](https://github.com/JoshiCodes/RJA/wiki/Usage)
 * [General Usage](https://github.com/JoshiCodes/RJA/wiki/Usage#general-usage)
