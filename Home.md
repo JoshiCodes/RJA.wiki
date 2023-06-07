@@ -3,9 +3,10 @@ Welcome to the RJA wiki!
 # Overview
 * [Install](https://github.com/JoshiCodes/RJA#examples)
 
-# Usage
-* [RestActions]()
-* [Sending Messages]()
+# [Usage](https://github.com/JoshiCodes/RJA/wiki/Usage)
+* [General Usage](https://github.com/JoshiCodes/RJA/wiki/Usage#general-usage)
+* [RestActions](https://github.com/JoshiCodes/RJA/wiki/Usage#restactions)
+* [Sending Messages](https://github.com/JoshiCodes/RJA/wiki/Usage#sending-messages)
 * [Events and EventListeners]()
 * [Caching]()
 * [Emojis]()
