@@ -42,6 +42,7 @@ These methods usually make use of the `RestAction` class. RestActions are used t
 To get the data, you can use the `complete()` method, which *can* block the current thread until the data is fetched.
 If you want to handle the data async, you can use the `queue()` method, which takes a `Consumer<T>` as parameter.
 The queue() method can also be called without any parameters or with two parameters, which are a `Consumer<T>` and a `Consumer<Throwable>`.
+`#queue()` will add the RestAction to a queue and will execute it as soon as possible. This may take some time.
 
 ```java
 RJA rja = builder.build();
